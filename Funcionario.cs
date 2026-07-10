@@ -37,6 +37,7 @@
         else
         {
             Salario += valor;
+            Console.WriteLine($"o {Nome} agora tem um salario de {Salario}");
         }
     }
 
@@ -44,11 +45,12 @@
     {
         if (valor < 0 || Salario < valor)
         {
-            Console.WriteLine("Não é possivel reduzir o salario mais que o valor inicial");
+            Console.WriteLine("Não é possivel reduzir o salario mais que o valor inicial ou usar valores negativo");
         }
         else
         {
             Salario -= valor;
+            Console.WriteLine($"o {Nome} agora tem um salario de {Salario}");
         }
     }
 
